@@ -1,4 +1,4 @@
-## Django + ReactJS Specialist
+## Software Developer (Python,PHP,Django,Symfony,Apache2)
 
 Building apps and sites while documenting my mistakes.
 Love the process!
